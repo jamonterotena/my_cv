@@ -1,12 +1,12 @@
 career-profile:
     title: ABOUT ME
     summary: |
-          - [I planned the research strategy, designed **workflows** in R for **integrating, clearning, analyzing and interpreting** **OMIC data** **via machine learning (ML)** and documented everything with Quarto for my PhD project (LINK)](https://jamonterotena.github.io/bnapus.reco.ml/gw_workflow.html)
-          - Experience managing large-scale **Next Generation Sequencing (NGS) genomic data** for variant calling using optimized pipelines operated via SLURM in **Linux**-based **High-Performance Computing (HPC)** clusters
-          - Strong record in workflow development and interactive **Shiny** apps for [complex biological data visualization](https://jamonterotena.github.io/The-Impact-of-Oil-Crops/)
+          - [I planned the research strategy, designed **workflows** in R for **integrating, clearning, analyzing and interpreting** **multiomic data** **via machine learning (ML)** and documented everything with Quarto for my PhD project (LINK)](https://jamonterotena.github.io/bnapus.reco.ml/gw_workflow.html)
           - Excellent bioinformatics skills as an [expert **R** user, developing homemade tools for analyzing complex genomic data](https://github.com/GoliczGenomeLab/haploMAGIC), and proficient in python
+          - Experience managing large-scale **Next Generation Sequencing (NGS) genomic data** for variant calling using optimized pipelines operated via Slurm in **Linux**-based **High-Performance Computing (HPC)** clusters
+          - Strong record in workflow development and interactive **Shiny** apps for [complex biological data visualization](https://jamonterotena.github.io/The-Impact-of-Oil-Crops/)
           - Support and mentorship in bioinformatics team provided [- See letter of recommendation](https://drive.proton.me/urls/2MRNSK703M#BQLO4og93WI0)
-          - [award-winning communication skills](https://www.youtube.com/watch?v=wlufwc6DqV4&t=478s)
+          - [Award-winning communication skills](https://www.youtube.com/watch?v=wlufwc6DqV4&t=478s)
 #          - Development of **front-end** tools with **Shiny** for [complex biological data visualization](https://jamonterotena.github.io/The-Impact-of-Oil-Crops/)
 #          - Multilingual, self-confident conversationist with [award-winning presentation skills](https://www.youtube.com/watch?v=wlufwc6DqV4&t=478s) and experience in teaching in a British senior school
 #          - Experience with Amazon Web Services (AWS) Cloud Computing, SQL, BLAST and Ensembl
@@ -33,7 +33,7 @@ experiences:
           - [I planned the research strategy, designed **workflows** in R for **integrating, clearning, analyzing and interpreting** **RNAseq** and other heterogeneous **OMIC data** **via machine learning (ML)** and documented everything with Quarto for my PhD project (LINK)](https://jamonterotena.github.io/bnapus.reco.ml/gw_workflow.html)
           - Developed **[novel bioinformatics tools](https://github.com/GoliczGenomeLab/haploMAGIC)** for genomic recombination analysis, leading to **[high-impact publications](https://academic.oup.com/g3journal/article/14/8/jkae109/7684607)**
           - Work in HPC environments using SLURM and Git version control
-          - Developed pipelines for OMICS data processing and analysis in R and bash
+          - Developed pipelines for multiomic data processing and analysis in R and bash
           - Created interactive [Shiny applications](https://jamonterotena.github.io/The-Impact-of-Oil-Crops/) and [Markdown reports](https://jamonterotena.github.io/bnapus.reco.ml/gw_workflow.html) for summarization and data exploration, supporting interdisciplinary collaborations.
           - Trained colleagues on the use of Git and mentored a master thesis student with positive feedback ([See letter of recommendation](https://drive.proton.me/urls/2MRNSK703M#BQLO4og93WI0))
 #          - Presented research at leading conferences, earning **[Best Student Presentation at IRC 2023](https://www.youtube.com/watch?v=wlufwc6DqV4&t=478s)**
@@ -185,7 +185,7 @@ sidebar:
      
     # Profile information
     name: Jose Montero
-    tagline: Passionate, Team-Oriented Bioinformatician with Expertise in Multi-Omics
+    tagline: Curious, Skilled Bioinformatician & Data Scientist with Breeding Background
     avatar: agrobioinformatics.jpg #profile.png  # Make sure this image is available in the /assets/images/ folder
     
     # Sidebar links
@@ -216,14 +216,14 @@ sidebar:
           info:
             - idiom: R
               level: ★★★★★
-            - idiom: Python
-              level: ★★★☆☆
             - idiom: Bash
               level: ★★★★★              
             - idiom: Shiny
               level: ★★★★★  
             - idiom: SLURM for HPC
               level: ★★★★★
+            - idiom: Python
+              level: ★★★★☆
             - idiom: SQL
               level: ★★★☆☆          
         - title: 🧬 Bioinformatics & Omics
@@ -254,6 +254,8 @@ sidebar:
 #              level: ★★★★☆
         - title: 🛠️ Software & Tools
           info:
+            - idiom: Machine Learning (tidyverse, scikitlearn)
+              level: ★★★★★
             - idiom: Git (Version Control)
               level: ★★★★★
             - idiom: Amazon Web Services (AWS)
@@ -262,19 +264,21 @@ sidebar:
               level: ★★★★★
             - idiom: MarkDown/Quarto
               level: ★★★★☆
-            - idiom: Machine Learning (tidyverse, scikitlearn)
-              level: ★★★★★
         - title: 🖥️ Computing & Infrastructure
           info:
             - idiom: High-Performance Computing
               level: ★★★★★
+            - idiom: Git/GitHub
+              level: ★★★★★              
             - idiom: Linux Terminal
               level: ★★★★☆
         - title: 🎯 Productivity
           info:
             - idiom: Fast Typing
               level: ★★★★★
-            - idiom: Version Control
+            - idiom: Trello
+              level: ★★★★★              
+            - idiom: Version Control (Git)
               level: ★★★☆☆
         - title: 🚗 Other Skills
           info:
@@ -290,6 +294,7 @@ sidebar:
         - item:  "🎸 Classical Guitar"
         - item:  "🚵 Mountain Bike"
         - item:  "🗣️ Languages"
+
 
 
 
